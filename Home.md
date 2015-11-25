@@ -12,3 +12,14 @@ The example script will first initialize the apps and connect the two relevant f
 The ComsolDummy app provides a Field object with some arbitrary cone shaped mesh. The Mie and Tracer apps then perform the tracing via ```solveStep()```-functions. Resulting absorption Field is then saved to VTK-format.
 
 NOTE: You will need to get the ComsolDummy app and an example output of the tracer (tracer binary) from the developers separately.
+
+---
+
+### NetworkTest
+
+This is a networked test for single instances of raytracer-api and mie-api. [```Network test```](https://github.com/ollitapa/MMP-TracerApi/blob/master/Tests/NetworkTest) 
+The MieServer and TracerServer must be started using the ```runMieServerSingle``` and ```runTracerServerSingle``` processes using the configuration files in the example folder. 
+
+On the client machine the example test script ```networkTest.py``` can be then run.
+
+
